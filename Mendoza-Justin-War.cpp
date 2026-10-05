@@ -8,7 +8,7 @@
 #include <vector>       // std::vector
 
 // Maximum number of rounds and war card count
-constexpr int kMaxRounds = 555;
+constexpr int kMaxRounds = 23;
 constexpr std::size_t kWarCardCount = 4; // Cards each side commits to a war; the last is face up
 constexpr std::size_t kPlayerCount = 2;
 constexpr std::size_t kTiedRoundPileSize = 2; // The number of cards in the pile that indicates a tied round
@@ -19,10 +19,10 @@ enum class Suit { Clubs, Diamonds, Hearts, Spades, Count };
 enum class Rank { Two, Three, Four, Five, Six, Seven, Eight, Nine, Ten, Jack, Queen, King, Ace, Count };
 enum class Winner { Player, Computer, Count };
 
-// Names for suits, ranks, and winners
-constexpr std::array<std::string_view, static_cast<std::size_t>(Suit::Count)> kSuitNames = {{"Clubs", "Diamonds", "Hearts", "Spades"}};
+// Names for ranks and the phrase announcing each winner
 constexpr std::array<std::string_view, static_cast<std::size_t>(Rank::Count)> kRankNames = {{"2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K", "A"}};
-constexpr std::array<std::string_view, static_cast<std::size_t>(Winner::Count)> kWinnerNames = {{"Player", "Computer"}};
+constexpr std::array<std::string_view, static_cast<std::size_t>(Winner::Count)> kVictoryPhrases = {{"You win", "Computer wins"}};
+constexpr std::size_t kDeckSize = static_cast<std::size_t>(Suit::Count) * static_cast<std::size_t>(Rank::Count);
 
 // Represents a playing card with a rank and suit
 struct Card
@@ -35,21 +35,20 @@ struct Card
 using Hand = std::vector<Card>;
 using OptionalCard = std::optional<Card>;
 
-// Overloads the output stream operator to print an optional card, showing "(no cards)" if it is empty
+// Uses the overloaded output stream operator to print an optional card's rank
 std::ostream& operator<<(std::ostream& output, const OptionalCard& card)
 {
     if (!card)
     {
-        return output << "(no cards)";
+        return output << "no card";
     }
-    return output << kRankNames[static_cast<std::size_t>(card->rank)] << " of "
-                  << kSuitNames[static_cast<std::size_t>(card->suit)];
+    return output << kRankNames[static_cast<std::size_t>(card->rank)]; // Print the rank of the card
 }
 
-// Returns the name of the winner as a string view
-std::string_view GetWinnerName(Winner winner)
+// Returns the phrase announcing the winner, such as "You win"
+std::string_view GetVictoryPhrase(Winner winner)
 {
-    return kWinnerNames[static_cast<std::size_t>(winner)];
+    return kVictoryPhrases[static_cast<std::size_t>(winner)];
 }
 
 // Returns a reference to the random number generator used throughout the game
@@ -91,7 +90,7 @@ Winner ResolveWar(Hand& playerHand, Hand& computerHand, Hand& pile)
     {
         const OptionalCard playerFaceUp = RevealWarCards(playerHand, pile);
         const OptionalCard computerFaceUp = RevealWarCards(computerHand, pile);
-        std::cout << "  WAR! Face up: Player " << playerFaceUp << " vs Computer " << computerFaceUp << '\n';
+        std::cout << "War cards played. You drew " << playerFaceUp << ". Computer drew " << computerFaceUp << ". ";
 
         if (!playerFaceUp || !computerFaceUp)
         {
@@ -103,6 +102,7 @@ Winner ResolveWar(Hand& playerHand, Hand& computerHand, Hand& pile)
         {
             return playerFaceUp->rank > computerFaceUp->rank ? Winner::Player : Winner::Computer;
         }
+        std::cout << "Another tie, WAR again!\n";
     }
 }
 
@@ -115,38 +115,41 @@ void PlayRound(Hand& playerHand, Hand& computerHand, int roundNumber)
     const Card playerCard = DrawTopCard(playerHand);
     const Card computerCard = DrawTopCard(computerHand);
     Hand pile = {playerCard, computerCard};
-    std::cout << "Round " << roundNumber << ": Player " << OptionalCard(playerCard) << " vs Computer "
-              << OptionalCard(computerCard) << '\n';
+    std::cout << "Round " << roundNumber << ": You drew " << OptionalCard(playerCard) << ". Computer drew "
+              << OptionalCard(computerCard) << ". ";
 
     Winner roundWinner = playerCard.rank > computerCard.rank ? Winner::Player : Winner::Computer;
     if (playerCard.rank == computerCard.rank)
     {
+        std::cout << "WAR!\n";
         roundWinner = ResolveWar(playerHand, computerHand, pile);
+        std::cout << GetVictoryPhrase(roundWinner) << " the war!\n";
+    }
+    else
+    {
+        std::cout << GetVictoryPhrase(roundWinner) << " the round.\n";
     }
 
     // Won cards go to the bottom of the winner's hand (the front of the vector)
     Hand& winnerHand = roundWinner == Winner::Player ? playerHand : computerHand;
     winnerHand.insert(winnerHand.begin(), pile.begin(), pile.end());
-    std::cout << "  " << GetWinnerName(roundWinner) << " wins " << pile.size() << " cards. (Player "
-              << playerHand.size() << ", Computer " << computerHand.size() << ")\n"; // Shows the result of the round
 }
 
-// Displays the final results of the game, including the number of rounds played and the winner
-void DisplayResults(const Hand& playerHand, const Hand& computerHand, int roundsPlayed)
+// Displays each side's final card count and the overall winner
+void DisplayResults(const Hand& playerHand, const Hand& computerHand)
 {
-    assert(roundsPlayed >= 0 && roundsPlayed <= kMaxRounds && "Rounds played must be within the round limit"); // Ensures the number of rounds played is within the allowed limit
+    assert(playerHand.size() + computerHand.size() == kDeckSize && "No cards may be lost or created during play"); // Ensures every card is still in one of the two hands
 
-    std::cout << "\nFinal results\nRounds played : " << roundsPlayed
-              << "\nPlayer cards  : " << playerHand.size()
+    std::cout << "Game complete. Final results:\nYour cards: " << playerHand.size()
               << "\nComputer cards: " << computerHand.size() << '\n';
 
     if (playerHand.size() == computerHand.size())
     {
-        std::cout << "The game is a draw.\n";
+        std::cout << "It's a draw!\n";
         return;
     }
     const Winner overallWinner = playerHand.size() > computerHand.size() ? Winner::Player : Winner::Computer;
-    std::cout << GetWinnerName(overallWinner) << " wins the game!\n"; // Shows the final winner of the game
+    std::cout << GetVictoryPhrase(overallWinner) << "!\n"; // Shows the final winner of the game
 }
 
 // Builds an ordered deck with one card for every rank and suit combination
@@ -173,6 +176,7 @@ int main()
     const auto dealSplitPoint = deck.begin() + static_cast<std::ptrdiff_t>(deck.size() / kPlayerCount);
     Hand playerHand(deck.begin(), dealSplitPoint);
     Hand computerHand(dealSplitPoint, deck.end());
+    std::cout << "Deck shuffled. " << playerHand.size() << " cards dealt to each. Let's play!\n";
 
     int roundsPlayed = 0;
     while (!playerHand.empty() && !computerHand.empty() && roundsPlayed < kMaxRounds)
@@ -180,6 +184,6 @@ int main()
         PlayRound(playerHand, computerHand, ++roundsPlayed);
     }
 
-    DisplayResults(playerHand, computerHand, roundsPlayed);
+    DisplayResults(playerHand, computerHand);
     return 0;
 }
