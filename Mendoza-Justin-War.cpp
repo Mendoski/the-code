@@ -8,7 +8,7 @@
 #include <vector>       // std::vector
 
 // Maximum number of rounds and war card count
-constexpr int kMaxRounds = 34;
+constexpr int kMaxRounds = 555;
 constexpr std::size_t kWarCardCount = 4; // Cards each side commits to a war; the last is face up
 constexpr std::size_t kPlayerCount = 2;
 constexpr std::size_t kTiedRoundPileSize = 2; // The number of cards in the pile that indicates a tied round
@@ -170,9 +170,9 @@ int main()
     std::shuffle(deck.begin(), deck.end(), GetRandomGenerator());
 
     // The deck is shuffled, so each side simply gets half of it
-    const auto SplitPoint = deck.begin() + static_cast<std::ptrdiff_t>(deck.size() / kPlayerCount);
-    Hand playerHand(deck.begin(), SplitPoint);
-    Hand computerHand(SplitPoint, deck.end());
+    const auto dealSplitPoint = deck.begin() + static_cast<std::ptrdiff_t>(deck.size() / kPlayerCount);
+    Hand playerHand(deck.begin(), dealSplitPoint);
+    Hand computerHand(dealSplitPoint, deck.end());
 
     int roundsPlayed = 0;
     while (!playerHand.empty() && !computerHand.empty() && roundsPlayed < kMaxRounds)
