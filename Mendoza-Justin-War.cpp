@@ -8,6 +8,9 @@
 #include <string_view>  // std::string_view
 #include <vector>       // std::vector
 
+#ifdef _MSC_VER
+#pragma warning(disable : 5045) // Informational unless /Qspectre is enabled
+#endif
 
 // Maximum number of rounds and war card count
 constexpr int kMaxRounds = 23;
