@@ -1,11 +1,13 @@
 #include <algorithm>    // std::shuffle, std::min
 #include <array>        // std::array
 #include <cassert>      // assert
+#include <cstddef>      // std::size_t, std::ptrdiff_t
 #include <iostream>     // std::cout
 #include <optional>     // std::optional
 #include <random>       // std::mt19937
 #include <string_view>  // std::string_view
 #include <vector>       // std::vector
+
 
 // Maximum number of rounds and war card count
 constexpr int kMaxRounds = 23;
@@ -14,10 +16,10 @@ constexpr std::size_t kPlayerCount = 2;
 constexpr std::size_t kTiedRoundPileSize = 2; // The number of cards in the pile that indicates a tied round
 constexpr int kFirstRoundNumber = 1;
 
-// Enumerations for suits, ranks, and winners
-enum class Suit { Clubs, Diamonds, Hearts, Spades, Count };
-enum class Rank { Two, Three, Four, Five, Six, Seven, Eight, Nine, Ten, Jack, Queen, King, Ace, Count };
-enum class Winner { Player, Computer, Count };
+// Enumerations for suits, ranks, and winners (Explicitly typed to std::size_t to eliminate conversion and alignment diagnostics)
+enum class Suit : std::size_t { Clubs, Diamonds, Hearts, Spades, Count };
+enum class Rank : std::size_t { Two, Three, Four, Five, Six, Seven, Eight, Nine, Ten, Jack, Queen, King, Ace, Count };
+enum class Winner : std::size_t { Player, Computer, Count };
 
 // Names for ranks and the phrase announcing each winner
 constexpr std::array<std::string_view, static_cast<std::size_t>(Rank::Count)> kRankNames = {{"2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K", "A"}};
@@ -156,9 +158,9 @@ void DisplayResults(const Hand& playerHand, const Hand& computerHand)
 std::vector<Card> BuildDeck()
 {
     std::vector<Card> deck;
-    for (int suit = 0; suit < static_cast<int>(Suit::Count); ++suit)
+    for (std::size_t suit = 0; suit < static_cast<std::size_t>(Suit::Count); ++suit)
     {
-        for (int rank = 0; rank < static_cast<int>(Rank::Count); ++rank)
+        for (std::size_t rank = 0; rank < static_cast<std::size_t>(Rank::Count); ++rank)
         {
             deck.push_back({static_cast<Rank>(rank), static_cast<Suit>(suit)});
         }
