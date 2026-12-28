@@ -84,6 +84,16 @@ package_source:
 package_source/fast: package_source
 .PHONY : package_source/fast
 
+# Special rule for the target test
+test:
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running tests..."
+	C:\msys64\ucrt64\bin\ctest.exe $(ARGS)
+.PHONY : test
+
+# Special rule for the target test
+test/fast: test
+.PHONY : test/fast
+
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "No interactive CMake dialog available..."
@@ -181,17 +191,43 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named GameOfLife
+# Target rules for targets named TetrisCore
 
 # Build rule for target.
-GameOfLife: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 GameOfLife
-.PHONY : GameOfLife
+TetrisCore: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 TetrisCore
+.PHONY : TetrisCore
 
 # fast build rule for target.
-GameOfLife/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameOfLife.dir\build.make CMakeFiles/GameOfLife.dir/build
-.PHONY : GameOfLife/fast
+TetrisCore/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisCore.dir\build.make CMakeFiles/TetrisCore.dir/build
+.PHONY : TetrisCore/fast
+
+#=============================================================================
+# Target rules for targets named Tetris
+
+# Build rule for target.
+Tetris: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 Tetris
+.PHONY : Tetris
+
+# fast build rule for target.
+Tetris/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Tetris.dir\build.make CMakeFiles/Tetris.dir/build
+.PHONY : Tetris/fast
+
+#=============================================================================
+# Target rules for targets named TetrisTests
+
+# Build rule for target.
+TetrisTests: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 TetrisTests
+.PHONY : TetrisTests
+
+# fast build rule for target.
+TetrisTests/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisTests.dir\build.make CMakeFiles/TetrisTests.dir/build
+.PHONY : TetrisTests/fast
 
 #=============================================================================
 # Target rules for targets named screen
@@ -232,29 +268,149 @@ component/fast:
 	$(MAKE) $(MAKESILENT) -f _deps\ftxui-build\CMakeFiles\component.dir\build.make _deps/ftxui-build/CMakeFiles/component.dir/build
 .PHONY : component/fast
 
-5001/GameOfLife.obj: 5001/GameOfLife.cpp.obj
-.PHONY : 5001/GameOfLife.obj
+5001_Final/Mendoza-Justin-Tetris-Config.obj: 5001_Final/Mendoza-Justin-Tetris-Config.cpp.obj
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Config.obj
 
 # target to build an object file
-5001/GameOfLife.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameOfLife.dir\build.make CMakeFiles/GameOfLife.dir/5001/GameOfLife.cpp.obj
-.PHONY : 5001/GameOfLife.cpp.obj
+5001_Final/Mendoza-Justin-Tetris-Config.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisCore.dir\build.make CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-Config.cpp.obj
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Config.cpp.obj
 
-5001/GameOfLife.i: 5001/GameOfLife.cpp.i
-.PHONY : 5001/GameOfLife.i
+5001_Final/Mendoza-Justin-Tetris-Config.i: 5001_Final/Mendoza-Justin-Tetris-Config.cpp.i
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Config.i
 
 # target to preprocess a source file
-5001/GameOfLife.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameOfLife.dir\build.make CMakeFiles/GameOfLife.dir/5001/GameOfLife.cpp.i
-.PHONY : 5001/GameOfLife.cpp.i
+5001_Final/Mendoza-Justin-Tetris-Config.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisCore.dir\build.make CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-Config.cpp.i
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Config.cpp.i
 
-5001/GameOfLife.s: 5001/GameOfLife.cpp.s
-.PHONY : 5001/GameOfLife.s
+5001_Final/Mendoza-Justin-Tetris-Config.s: 5001_Final/Mendoza-Justin-Tetris-Config.cpp.s
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Config.s
 
 # target to generate assembly for a file
-5001/GameOfLife.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameOfLife.dir\build.make CMakeFiles/GameOfLife.dir/5001/GameOfLife.cpp.s
-.PHONY : 5001/GameOfLife.cpp.s
+5001_Final/Mendoza-Justin-Tetris-Config.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisCore.dir\build.make CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-Config.cpp.s
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Config.cpp.s
+
+5001_Final/Mendoza-Justin-Tetris-Main.obj: 5001_Final/Mendoza-Justin-Tetris-Main.cpp.obj
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Main.obj
+
+# target to build an object file
+5001_Final/Mendoza-Justin-Tetris-Main.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Tetris.dir\build.make CMakeFiles/Tetris.dir/5001_Final/Mendoza-Justin-Tetris-Main.cpp.obj
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Main.cpp.obj
+
+5001_Final/Mendoza-Justin-Tetris-Main.i: 5001_Final/Mendoza-Justin-Tetris-Main.cpp.i
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Main.i
+
+# target to preprocess a source file
+5001_Final/Mendoza-Justin-Tetris-Main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Tetris.dir\build.make CMakeFiles/Tetris.dir/5001_Final/Mendoza-Justin-Tetris-Main.cpp.i
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Main.cpp.i
+
+5001_Final/Mendoza-Justin-Tetris-Main.s: 5001_Final/Mendoza-Justin-Tetris-Main.cpp.s
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Main.s
+
+# target to generate assembly for a file
+5001_Final/Mendoza-Justin-Tetris-Main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Tetris.dir\build.make CMakeFiles/Tetris.dir/5001_Final/Mendoza-Justin-Tetris-Main.cpp.s
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Main.cpp.s
+
+5001_Final/Mendoza-Justin-Tetris-Results.obj: 5001_Final/Mendoza-Justin-Tetris-Results.cpp.obj
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Results.obj
+
+# target to build an object file
+5001_Final/Mendoza-Justin-Tetris-Results.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisCore.dir\build.make CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-Results.cpp.obj
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Results.cpp.obj
+
+5001_Final/Mendoza-Justin-Tetris-Results.i: 5001_Final/Mendoza-Justin-Tetris-Results.cpp.i
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Results.i
+
+# target to preprocess a source file
+5001_Final/Mendoza-Justin-Tetris-Results.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisCore.dir\build.make CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-Results.cpp.i
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Results.cpp.i
+
+5001_Final/Mendoza-Justin-Tetris-Results.s: 5001_Final/Mendoza-Justin-Tetris-Results.cpp.s
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Results.s
+
+# target to generate assembly for a file
+5001_Final/Mendoza-Justin-Tetris-Results.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisCore.dir\build.make CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-Results.cpp.s
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Results.cpp.s
+
+5001_Final/Mendoza-Justin-Tetris-State.obj: 5001_Final/Mendoza-Justin-Tetris-State.cpp.obj
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-State.obj
+
+# target to build an object file
+5001_Final/Mendoza-Justin-Tetris-State.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisCore.dir\build.make CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-State.cpp.obj
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-State.cpp.obj
+
+5001_Final/Mendoza-Justin-Tetris-State.i: 5001_Final/Mendoza-Justin-Tetris-State.cpp.i
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-State.i
+
+# target to preprocess a source file
+5001_Final/Mendoza-Justin-Tetris-State.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisCore.dir\build.make CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-State.cpp.i
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-State.cpp.i
+
+5001_Final/Mendoza-Justin-Tetris-State.s: 5001_Final/Mendoza-Justin-Tetris-State.cpp.s
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-State.s
+
+# target to generate assembly for a file
+5001_Final/Mendoza-Justin-Tetris-State.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisCore.dir\build.make CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-State.cpp.s
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-State.cpp.s
+
+5001_Final/Mendoza-Justin-Tetris-Tests.obj: 5001_Final/Mendoza-Justin-Tetris-Tests.cpp.obj
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Tests.obj
+
+# target to build an object file
+5001_Final/Mendoza-Justin-Tetris-Tests.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisTests.dir\build.make CMakeFiles/TetrisTests.dir/5001_Final/Mendoza-Justin-Tetris-Tests.cpp.obj
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Tests.cpp.obj
+
+5001_Final/Mendoza-Justin-Tetris-Tests.i: 5001_Final/Mendoza-Justin-Tetris-Tests.cpp.i
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Tests.i
+
+# target to preprocess a source file
+5001_Final/Mendoza-Justin-Tetris-Tests.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisTests.dir\build.make CMakeFiles/TetrisTests.dir/5001_Final/Mendoza-Justin-Tetris-Tests.cpp.i
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Tests.cpp.i
+
+5001_Final/Mendoza-Justin-Tetris-Tests.s: 5001_Final/Mendoza-Justin-Tetris-Tests.cpp.s
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Tests.s
+
+# target to generate assembly for a file
+5001_Final/Mendoza-Justin-Tetris-Tests.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisTests.dir\build.make CMakeFiles/TetrisTests.dir/5001_Final/Mendoza-Justin-Tetris-Tests.cpp.s
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-Tests.cpp.s
+
+5001_Final/Mendoza-Justin-Tetris-UI.obj: 5001_Final/Mendoza-Justin-Tetris-UI.cpp.obj
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-UI.obj
+
+# target to build an object file
+5001_Final/Mendoza-Justin-Tetris-UI.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisCore.dir\build.make CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-UI.cpp.obj
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-UI.cpp.obj
+
+5001_Final/Mendoza-Justin-Tetris-UI.i: 5001_Final/Mendoza-Justin-Tetris-UI.cpp.i
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-UI.i
+
+# target to preprocess a source file
+5001_Final/Mendoza-Justin-Tetris-UI.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisCore.dir\build.make CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-UI.cpp.i
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-UI.cpp.i
+
+5001_Final/Mendoza-Justin-Tetris-UI.s: 5001_Final/Mendoza-Justin-Tetris-UI.cpp.s
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-UI.s
+
+# target to generate assembly for a file
+5001_Final/Mendoza-Justin-Tetris-UI.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\TetrisCore.dir\build.make CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-UI.cpp.s
+.PHONY : 5001_Final/Mendoza-Justin-Tetris-UI.cpp.s
 
 # Help Target
 help:
@@ -270,13 +426,31 @@ help:
 	@echo ... package
 	@echo ... package_source
 	@echo ... rebuild_cache
-	@echo ... GameOfLife
+	@echo ... test
+	@echo ... Tetris
+	@echo ... TetrisCore
+	@echo ... TetrisTests
 	@echo ... component
 	@echo ... dom
 	@echo ... screen
-	@echo ... 5001/GameOfLife.obj
-	@echo ... 5001/GameOfLife.i
-	@echo ... 5001/GameOfLife.s
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-Config.obj
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-Config.i
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-Config.s
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-Main.obj
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-Main.i
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-Main.s
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-Results.obj
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-Results.i
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-Results.s
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-State.obj
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-State.i
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-State.s
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-Tests.obj
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-Tests.i
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-Tests.s
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-UI.obj
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-UI.i
+	@echo ... 5001_Final/Mendoza-Justin-Tetris-UI.s
 .PHONY : help
 
 

@@ -1,0 +1,37 @@
+# ninja log v7
+1	39	8171063826623349	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-mkdir	946860455c73dc7a
+1	39	8171063826623349	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-mkdir	946860455c73dc7a
+40	3135	8171063857583057	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-download	db1b4fc67440ff4a
+40	3135	8171063857583057	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-download	db1b4fc67440ff4a
+2	118	8182150077624802	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-update	b1eff1b71e17cc0b
+2	118	8182150077624802	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-update	b1eff1b71e17cc0b
+118	158	8182150079158826	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-patch	8ff85cde3ccb59ce
+118	158	8182150079158826	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-patch	8ff85cde3ccb59ce
+158	197	8182150079544707	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-configure	9108c4d9efbe3b75
+158	197	8182150079544707	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-configure	9108c4d9efbe3b75
+197	239	8182150079947746	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-build	120614728804d2ce
+197	239	8182150079947746	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-build	120614728804d2ce
+239	279	8182150080363679	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-install	df76da88bb65a256
+239	279	8182150080363679	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-install	df76da88bb65a256
+279	318	8182150080743744	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-test	31204f01101f6228
+279	318	8182150080743744	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-test	31204f01101f6228
+318	370	8182150081272953	CMakeFiles/ftxui-populate-complete	717b3cec349de516
+318	370	8182150081272953	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-done	717b3cec349de516
+318	370	8182150081272953	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/CMakeFiles/ftxui-populate-complete	717b3cec349de516
+318	370	8182150081272953	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-done	717b3cec349de516
+2	118	8182159031715850	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-update	b1eff1b71e17cc0b
+2	118	8182159031715850	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-update	b1eff1b71e17cc0b
+118	159	8182159033255403	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-patch	8ff85cde3ccb59ce
+118	159	8182159033255403	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-patch	8ff85cde3ccb59ce
+159	200	8182159033657889	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-configure	9108c4d9efbe3b75
+159	200	8182159033657889	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-configure	9108c4d9efbe3b75
+200	242	8182159034083697	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-build	120614728804d2ce
+200	242	8182159034083697	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-build	120614728804d2ce
+242	282	8182159034471523	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-install	df76da88bb65a256
+242	282	8182159034471523	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-install	df76da88bb65a256
+282	322	8182159034887380	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-test	31204f01101f6228
+282	322	8182159034887380	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-test	31204f01101f6228
+322	375	8182159035422874	CMakeFiles/ftxui-populate-complete	717b3cec349de516
+322	375	8182159035422874	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-done	717b3cec349de516
+322	375	8182159035422874	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/CMakeFiles/ftxui-populate-complete	717b3cec349de516
+322	375	8182159035422874	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-done	717b3cec349de516

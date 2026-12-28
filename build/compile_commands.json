@@ -1,9 +1,39 @@
 [
 {
   "directory": "C:/Users/Justi/Desktop/the code/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GameOfLife.dir\\includes_CXX.rsp -g -std=c++23 -o CMakeFiles\\GameOfLife.dir\\5001\\GameOfLife.cpp.obj -c \"C:\\Users\\Justi\\Desktop\\the code\\5001\\GameOfLife.cpp\"",
-  "file": "C:/Users/Justi/Desktop/the code/5001/GameOfLife.cpp",
-  "output": "CMakeFiles/GameOfLife.dir/5001/GameOfLife.cpp.obj"
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\TetrisCore.dir\\includes_CXX.rsp -g -std=c++23 -Wall -Wextra -o CMakeFiles\\TetrisCore.dir\\5001_Final\\Mendoza-Justin-Tetris-Config.cpp.obj -c \"C:\\Users\\Justi\\Desktop\\the code\\5001 Final\\Mendoza-Justin-Tetris-Config.cpp\"",
+  "file": "C:/Users/Justi/Desktop/the code/5001 Final/Mendoza-Justin-Tetris-Config.cpp",
+  "output": "CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-Config.cpp.obj"
+},
+{
+  "directory": "C:/Users/Justi/Desktop/the code/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\TetrisCore.dir\\includes_CXX.rsp -g -std=c++23 -Wall -Wextra -o CMakeFiles\\TetrisCore.dir\\5001_Final\\Mendoza-Justin-Tetris-State.cpp.obj -c \"C:\\Users\\Justi\\Desktop\\the code\\5001 Final\\Mendoza-Justin-Tetris-State.cpp\"",
+  "file": "C:/Users/Justi/Desktop/the code/5001 Final/Mendoza-Justin-Tetris-State.cpp",
+  "output": "CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-State.cpp.obj"
+},
+{
+  "directory": "C:/Users/Justi/Desktop/the code/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\TetrisCore.dir\\includes_CXX.rsp -g -std=c++23 -Wall -Wextra -o CMakeFiles\\TetrisCore.dir\\5001_Final\\Mendoza-Justin-Tetris-Results.cpp.obj -c \"C:\\Users\\Justi\\Desktop\\the code\\5001 Final\\Mendoza-Justin-Tetris-Results.cpp\"",
+  "file": "C:/Users/Justi/Desktop/the code/5001 Final/Mendoza-Justin-Tetris-Results.cpp",
+  "output": "CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-Results.cpp.obj"
+},
+{
+  "directory": "C:/Users/Justi/Desktop/the code/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\TetrisCore.dir\\includes_CXX.rsp -g -std=c++23 -Wall -Wextra -o CMakeFiles\\TetrisCore.dir\\5001_Final\\Mendoza-Justin-Tetris-UI.cpp.obj -c \"C:\\Users\\Justi\\Desktop\\the code\\5001 Final\\Mendoza-Justin-Tetris-UI.cpp\"",
+  "file": "C:/Users/Justi/Desktop/the code/5001 Final/Mendoza-Justin-Tetris-UI.cpp",
+  "output": "CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-UI.cpp.obj"
+},
+{
+  "directory": "C:/Users/Justi/Desktop/the code/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DTETRIS_SOURCE_DIR=\"\\\"C:/Users/Justi/Desktop/the code/5001 Final\\\"\" @CMakeFiles\\Tetris.dir\\includes_CXX.rsp -g -std=c++23 -Wall -Wextra -o CMakeFiles\\Tetris.dir\\5001_Final\\Mendoza-Justin-Tetris-Main.cpp.obj -c \"C:\\Users\\Justi\\Desktop\\the code\\5001 Final\\Mendoza-Justin-Tetris-Main.cpp\"",
+  "file": "C:/Users/Justi/Desktop/the code/5001 Final/Mendoza-Justin-Tetris-Main.cpp",
+  "output": "CMakeFiles/Tetris.dir/5001_Final/Mendoza-Justin-Tetris-Main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Justi/Desktop/the code/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\TetrisTests.dir\\includes_CXX.rsp -g -std=c++23 -Wall -Wextra -o CMakeFiles\\TetrisTests.dir\\5001_Final\\Mendoza-Justin-Tetris-Tests.cpp.obj -c \"C:\\Users\\Justi\\Desktop\\the code\\5001 Final\\Mendoza-Justin-Tetris-Tests.cpp\"",
+  "file": "C:/Users/Justi/Desktop/the code/5001 Final/Mendoza-Justin-Tetris-Tests.cpp",
+  "output": "CMakeFiles/TetrisTests.dir/5001_Final/Mendoza-Justin-Tetris-Tests.cpp.obj"
 },
 {
   "directory": "C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build",

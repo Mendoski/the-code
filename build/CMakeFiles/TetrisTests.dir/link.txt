@@ -1,0 +1,3 @@
+C:\msys64\ucrt64\bin\cmake.exe -E rm -f CMakeFiles\TetrisTests.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\TetrisTests.dir/objects.a @CMakeFiles\TetrisTests.dir\objects1.rsp
+C:\msys64\ucrt64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\TetrisTests.dir/objects.a -Wl,--no-whole-archive -o TetrisTests.exe -Wl,--out-implib,libTetrisTests.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\TetrisTests.dir\linkLibs.rsp

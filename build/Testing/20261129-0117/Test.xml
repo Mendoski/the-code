@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20261129-0117-Experimental"
+	Name="(empty)"
+	Generator="ctest-4.4.2"
+	CompilerName=""
+	CompilerVersion=""
+	OSName="Windows"
+	Hostname="Justino"
+	OSRelease="10.0.26200"
+	OSVersion="Windows 10"
+	OSPlatform="AMD64"
+	Is64Bits="1"
+	VendorString=""
+	VendorID="Unknown Manufacturer"
+	FamilyID="0"
+	ModelID="0"
+	ModelName=""
+	ProcessorCacheSize="0"
+	NumberOfLogicalCPU="16"
+	NumberOfPhysicalCPU="8"
+	TotalVirtualMemory="3968"
+	TotalPhysicalMemory="63092"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="4700.000000"
+	>
+	<Testing>
+		<StartDateTime>Dec 28 15:42 Eastern Standard Time</StartDateTime>
+		<StartTestTime>1798490543</StartTestTime>
+		<TestList/>
+		<EndDateTime>Dec 28 15:42 Eastern Standard Time</EndDateTime>
+		<EndTestTime>1798490543</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

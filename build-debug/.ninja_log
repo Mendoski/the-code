@@ -1,0 +1,113 @@
+# ninja log v7
+25	600	8181101735383143	_deps/ftxui-build/CMakeFiles/screen.dir/src/ftxui/screen/box.cpp.obj	88d98cf6d9fc144
+29	1435	8181101735414802	_deps/ftxui-build/CMakeFiles/screen.dir/src/ftxui/screen/color.cpp.obj	d52857f60b92748d
+31	1417	8181101735447527	_deps/ftxui-build/CMakeFiles/screen.dir/src/ftxui/screen/color_info.cpp.obj	14d3971632af8c8f
+73	1180	8181101735870522	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/box_helper.cpp.obj	747a5f99e58d1f4f
+43	1693	8181101735555169	_deps/ftxui-build/CMakeFiles/screen.dir/src/ftxui/screen/string.cpp.obj	af21d841704b45ca
+34	1385	8181101735477906	_deps/ftxui-build/CMakeFiles/screen.dir/src/ftxui/screen/surface.cpp.obj	ec782f1775ccf5b0
+1417	1728	8181101749310504	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/flexbox_config.cpp.obj	d469cd31afe10a0f
+22	1322	8181101735352908	_deps/ftxui-build/CMakeFiles/screen.dir/src/ftxui/util/ref.cpp.obj	7f80060ad6e9276c
+65	2078	8181101735785052	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/bold.cpp.obj	571b3c277aca8763
+51	1859	8181101735630165	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/automerge.cpp.obj	b67f27e03591bfce
+84	1974	8181101735971910	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/clear_under.cpp.obj	a4b7b00b8ff99ed2
+56	1880	8181101735683701	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/selection_style.cpp.obj	1c4d0929867acb5
+99	2234	8181101736115351	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/composite_decorator.cpp.obj	c0d4c62e4779a3ad
+60	1865	8181101735737723	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/blink.cpp.obj	a902c8b40fe0bb75
+69	3165	8181101735814819	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/border.cpp.obj	b226708475232d65
+89	1966	8181101736027727	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/color.cpp.obj	272338d319fbb540
+1435	3223	8181101749472419	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/flexbox_helper.cpp.obj	6b3c778350ad9896
+601	3046	8181101741140751	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/dbox.cpp.obj	d095842529cc013e
+1180	3262	8181101746928389	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/dim.cpp.obj	884f242c77ebfbf6
+1385	4594	8181101748983496	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/flexbox.cpp.obj	75c3ee65902b1702
+47	2013	8181101735609852	_deps/ftxui-build/CMakeFiles/screen.dir/src/ftxui/screen/terminal.cpp.obj	1f70d69438a3c405
+80	4599	8181101735931122	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/canvas.cpp.obj	41b247e79aed8ce7
+1322	4605	8181101748356222	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/flex.cpp.obj	c04c78d36acdfcd2
+1694	4530	8181101752058820	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/focus.cpp.obj	97ebddb1b047d91b
+1859	4556	8181101753715818	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/gauge.cpp.obj	957ec65146d97a9a
+1966	4588	8181101754802044	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/hbox.cpp.obj	8b3ae478e9c77636
+1866	4514	8181101753791916	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/graph.cpp.obj	b998a2bb437004c9
+1975	4523	8181101754875210	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/hyperlink.cpp.obj	429a1058f7f66f9a
+39	4576	8181101735523437	_deps/ftxui-build/CMakeFiles/screen.dir/src/ftxui/screen/screen.cpp.obj	ff224265f4794a67
+2014	4563	8181101755257720	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/inverted.cpp.obj	220f905ec8ea764a
+2078	4547	8181101755912040	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/italic.cpp.obj	b88b81ec2d7ae0b4
+1728	4539	8181101752412625	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/frame.cpp.obj	4d6405996574c33d
+1880	4568	8181101753940977	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/gridbox.cpp.obj	8a5f480a12f615eb
+3046	4506	8181101765593262	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/node.cpp.obj	2a5a6687ca02458b
+4576	4773	8181101780887754	_deps/ftxui-build/libftxui-screen.a	27243655c398ab11
+3165	4611	8181101766786046	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/node_decorator.cpp.obj	3679b29a7b319178
+3262	6527	8181101767755485	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/reflect.cpp.obj	acf128a90bf88f02
+2235	4812	8181101757476828	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/linear_gradient.cpp.obj	c509d77e1ce3f0b4
+4514	6477	8181101780266413	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/selection.cpp.obj	4ee266e660b0ea40
+3223	5300	8181101767355568	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/paragraph.cpp.obj	299b992c0467a5b9
+4506	6745	8181101780195334	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/scroll_indicator.cpp.obj	5418a55b236b4a27
+4530	6636	8181101780430952	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/size.cpp.obj	f5e39880c1d81a2b
+4523	6795	8181101780358099	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/separator.cpp.obj	b970d29cbaae05a5
+4547	6761	8181101780596476	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/strikethrough.cpp.obj	ca8bcbab61ceac6a
+4568	6790	8181101780811717	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/underlined.cpp.obj	7ba75bcd3256646a
+4588	7068	8181101781012239	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/underlined_double.cpp.obj	74bb134a191f8b1
+4594	6930	8181101781069387	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/util.cpp.obj	c9ffe674550608a8
+4605	6539	8181101781186792	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/animation.cpp.obj	d536272efb0372b2
+4539	7511	8181101780517912	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/spinner.cpp.obj	c573b32c82ac6f4c
+4556	8812	8181101780702948	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/table.cpp.obj	5e30b9d435974538
+4599	6751	8181101781125404	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/vbox.cpp.obj	e31c596600f55135
+4563	6892	8181101780755806	_deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/text.cpp.obj	5273cbeb29d0429d
+4773	7686	8181101782857617	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/catch_event.cpp.obj	36c11eef14bf3bc3
+4612	7630	8181101781253022	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/button.cpp.obj	1f194806e575c1b
+6745	10165	8181101802573432	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/event.cpp.obj	19597b46c39227d6
+8812	9792	8181101823251868	_deps/ftxui-build/libftxui-dom.a	1666d96612174048
+5301	7949	8181101788138743	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/collapsible.cpp.obj	170a8c77ea3a3f65
+6478	9392	8181101799913286	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/component.cpp.obj	24cf951d01666df0
+4813	7553	8181101783256043	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/checkbox.cpp.obj	fe34f35e0bdbb7ff
+6539	10214	8181101800517679	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/container.cpp.obj	bc3b3bd686847800
+6751	9460	8181101802644337	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/hoverable.cpp.obj	78e065cadee5d945
+6636	10769	8181101801488122	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/dropdown.cpp.obj	83c317f4d64c3e21
+6527	9662	8181101800401326	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/component_options.cpp.obj	286a74e5280b553d
+6892	10979	8181101804054324	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/modal.cpp.obj	1667dce39a69259c
+6790	9217	8181101803039370	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/maybe.cpp.obj	3f96220b037b8bc9
+7068	9916	8181101805811720	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/renderer.cpp.obj	b4afd889ee9111c8
+6761	10288	8181101802750505	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/input.cpp.obj	365e520406b511ee
+7686	9808	8181101811996700	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/task.cpp.obj	304322700eeee286
+9392	11122	8181101829057763	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/terminal_input_parser.cpp.obj	99564f26efa0c715
+6930	10306	8181101804434110	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/radiobox.cpp.obj	9041f50f871b79c0
+7512	11651	8181101810249151	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/resizable_split.cpp.obj	e0cf301fd91a1e0b
+7949	10146	8181101814631550	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/task_queue.cpp.obj	78c31c4569abd8a9
+9217	11121	8181101827308093	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/task_runner.cpp.obj	1b9bb504ed9aadde
+6795	11048	8181101803085083	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/menu.cpp.obj	b7ab219aa6801cac
+9460	11635	8181101829728325	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/util.cpp.obj	5838214fb762b98f
+27	1187	8182150648955669	CMakeFiles/Tetris.dir/5001_Final/Mendoza-Justin-Tetris-Results.cpp.obj	bf76cdd2e4fcb363
+20	1992	8182150648885015	CMakeFiles/Tetris.dir/5001_Final/Mendoza-Justin-Tetris-Config.cpp.obj	71e44f5d627c00fb
+23	1784	8182150648915380	CMakeFiles/Tetris.dir/5001_Final/Mendoza-Justin-Tetris-State.cpp.obj	da56af9e39f6d983
+30	2076	8182150648986081	CMakeFiles/Tetris.dir/5001_Final/Mendoza-Justin-Tetris-UI.cpp.obj	3b3922a7214e3c70
+9663	12100	8181101831758013	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/window.cpp.obj	bb62b471ad1fc1ac
+16	2084	8182150648844630	CMakeFiles/Tetris.dir/5001_Final/Mendoza-Justin-Tetris-Main.cpp.obj	3a3b73125c11f16
+7630	12707	8181101811426924	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/slider.cpp.obj	ab1c228482d6492e
+7553	13164	8181101810664753	_deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/app.cpp.obj	1091222b11128cf4
+13164	13269	8181101866769004	_deps/ftxui-build/libftxui-component.a	a10efef28d732137
+2084	2187	8182150669532280	Tetris.exe	54eaaab874068d15
+43	1808	8182150649113351	CMakeFiles/TetrisTests.dir/5001_Final/Mendoza-Justin-Tetris-State.cpp.obj	c11502c1639fa7da
+36	1974	8182150649046875	CMakeFiles/TetrisTests.dir/5001_Final/Mendoza-Justin-Tetris-Config.cpp.obj	ab81b07aeadb4184
+33	2720	8182150649006235	CMakeFiles/TetrisTests.dir/5001_Final/Mendoza-Justin-Tetris-Tests.cpp.obj	b6ddbc481849fb4a
+47	2095	8182150649158784	CMakeFiles/TetrisTests.dir/5001_Final/Mendoza-Justin-Tetris-UI.cpp.obj	8650aff09d3e696b
+2720	2820	8182150675885800	TetrisTests.exe	3a6cf55f7acab915
+12	785	8182159036239309	build.ninja	56dff1acb3f47056
+12	785	8182159035974393	C:/Users/Justi/Desktop/the code/build-debug/cmake_install.cmake	56dff1acb3f47056
+12	785	8182159036156008	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-build/cmake_install.cmake	56dff1acb3f47056
+12	785	8182159036171115	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-build/examples/cmake_install.cmake	56dff1acb3f47056
+12	785	8182159036171115	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-build/doc/cmake_install.cmake	56dff1acb3f47056
+12	785	8182159035989574	C:/Users/Justi/Desktop/the code/build-debug/CTestTestfile.cmake	56dff1acb3f47056
+39	1205	8182150649072361	CMakeFiles/TetrisTests.dir/5001_Final/Mendoza-Justin-Tetris-Results.cpp.obj	334ee7fd2ef64082
+14	718	8182159036239309	build.ninja	56dff1acb3f47056
+14	718	8182159036239309	C:/Users/Justi/Desktop/the code/build-debug/cmake_install.cmake	56dff1acb3f47056
+14	718	8182159036239309	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-build/cmake_install.cmake	56dff1acb3f47056
+14	718	8182159036239309	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-build/examples/cmake_install.cmake	56dff1acb3f47056
+14	718	8182159036239309	C:/Users/Justi/Desktop/the code/build-debug/_deps/ftxui-build/doc/cmake_install.cmake	56dff1acb3f47056
+14	718	8182159036239309	C:/Users/Justi/Desktop/the code/build-debug/CTestTestfile.cmake	56dff1acb3f47056
+24	987	8182159036715446	CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-Results.cpp.obj	bd528b0d48bac82f
+21	1444	8182159036685002	CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-State.cpp.obj	4b8776eb5340578
+17	1595	8182159036639681	CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-Config.cpp.obj	f41b431e3941be6e
+31	1654	8182159036783922	CMakeFiles/Tetris.dir/5001_Final/Mendoza-Justin-Tetris-Main.cpp.obj	3a3b73125c11f16
+27	1690	8182159036750741	CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-UI.cpp.obj	f7b3ed8213e13ead
+1690	1767	8182159053370259	libTetrisCore.a	a42784668e97368c
+1767	1890	8182159054141750	Tetris.exe	e7278421053e3dc9
+34	2442	8182159036814212	CMakeFiles/TetrisTests.dir/5001_Final/Mendoza-Justin-Tetris-Tests.cpp.obj	b6ddbc481849fb4a
+2442	2543	8182159060890642	TetrisTests.exe	4924ef0025121658

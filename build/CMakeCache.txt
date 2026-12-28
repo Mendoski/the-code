@@ -31,8 +31,10 @@ CMAKE_BUILD_TYPE:STRING=Debug
 //Enable/Disable color output during build.
 CMAKE_COLOR_MAKEFILE:BOOL=ON
 
-//CXX compiler
-CMAKE_CXX_COMPILER:STRING=C:/msys64/ucrt64/bin/g++.exe
+//Full path to the compiler used for language <LANG>. Set by CMake
+// during compiler detection on the first configure; users may
+// override on the command line to select a specific toolchain.
+CMAKE_CXX_COMPILER:FILEPATH=C:/msys64/ucrt64/bin/g++.exe
 
 //A wrapper around 'ar' adding the appropriate '--plugin' option
 // for the GCC compiler
@@ -190,7 +192,7 @@ CMAKE_PROJECT_DESCRIPTION:STATIC=
 CMAKE_PROJECT_HOMEPAGE_URL:STATIC=
 
 //Value Computed by CMake
-CMAKE_PROJECT_NAME:STATIC=GameOfLife
+CMAKE_PROJECT_NAME:STATIC=Tetris
 
 //Value Computed by CMake
 CMAKE_PROJECT_SPDX_LICENSE:STATIC=
@@ -363,6 +365,18 @@ GameOfLife_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
 GameOfLife_SOURCE_DIR:STATIC=C:/Users/Justi/Desktop/the code
+
+//Build Tetris regression tests
+TETRIS_BUILD_TESTS:BOOL=ON
+
+//Value Computed by CMake
+Tetris_BINARY_DIR:STATIC=C:/Users/Justi/Desktop/the code/build
+
+//Value Computed by CMake
+Tetris_IS_TOP_LEVEL:STATIC=ON
+
+//Value Computed by CMake
+Tetris_SOURCE_DIR:STATIC=C:/Users/Justi/Desktop/the code
 
 //Value Computed by CMake
 ftxui_BINARY_DIR:STATIC=C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build

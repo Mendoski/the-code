@@ -1,0 +1,19 @@
+Start testing: Dec 05 18:17 Eastern Standard Time
+----------------------------------------------------------
+1/1 Testing: TetrisTests
+1/1 Test: TetrisTests
+Command: "C:/Users/Justi/Desktop/the code/build/TetrisTests.exe"
+Directory: C:/Users/Justi/Desktop/the code/build
+"TetrisTests" start time: Dec 05 18:17 Eastern Standard Time
+Output:
+----------------------------------------------------------
+All Tetris tests passed.
+<end of output>
+Test time =   0.19 sec
+----------------------------------------------------------
+Test Passed.
+"TetrisTests" end time: Dec 05 18:17 Eastern Standard Time
+"TetrisTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 05 18:17 Eastern Standard Time

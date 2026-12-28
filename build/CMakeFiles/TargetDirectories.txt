@@ -1,6 +1,9 @@
-C:/Users/Justi/Desktop/the code/build/CMakeFiles/GameOfLife.dir
+C:/Users/Justi/Desktop/the code/build/CMakeFiles/TetrisCore.dir
+C:/Users/Justi/Desktop/the code/build/CMakeFiles/Tetris.dir
+C:/Users/Justi/Desktop/the code/build/CMakeFiles/TetrisTests.dir
 C:/Users/Justi/Desktop/the code/build/CMakeFiles/package.dir
 C:/Users/Justi/Desktop/the code/build/CMakeFiles/package_source.dir
+C:/Users/Justi/Desktop/the code/build/CMakeFiles/test.dir
 C:/Users/Justi/Desktop/the code/build/CMakeFiles/edit_cache.dir
 C:/Users/Justi/Desktop/the code/build/CMakeFiles/rebuild_cache.dir
 C:/Users/Justi/Desktop/the code/build/CMakeFiles/list_install_components.dir
@@ -12,6 +15,7 @@ C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/CMakeFiles/dom.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/CMakeFiles/component.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/CMakeFiles/package.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/CMakeFiles/package_source.dir
+C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/CMakeFiles/test.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/CMakeFiles/edit_cache.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/CMakeFiles/rebuild_cache.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/CMakeFiles/list_install_components.dir
@@ -20,6 +24,7 @@ C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/CMakeFiles/install/local
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/CMakeFiles/install/strip.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/examples/CMakeFiles/package.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/examples/CMakeFiles/package_source.dir
+C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/examples/CMakeFiles/test.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/examples/CMakeFiles/edit_cache.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/examples/CMakeFiles/rebuild_cache.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/examples/CMakeFiles/list_install_components.dir
@@ -28,6 +33,7 @@ C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/examples/CMakeFiles/inst
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/examples/CMakeFiles/install/strip.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/doc/CMakeFiles/package.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/doc/CMakeFiles/package_source.dir
+C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/doc/CMakeFiles/test.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/doc/CMakeFiles/edit_cache.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/doc/CMakeFiles/rebuild_cache.dir
 C:/Users/Justi/Desktop/the code/build/_deps/ftxui-build/doc/CMakeFiles/list_install_components.dir

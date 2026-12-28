@@ -1,0 +1,2 @@
+C:\msys64\ucrt64\bin\ar.exe qc libTetrisCore.a "CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-Config.cpp.obj" "CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-State.cpp.obj" "CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-Results.cpp.obj" "CMakeFiles/TetrisCore.dir/5001_Final/Mendoza-Justin-Tetris-UI.cpp.obj"
+C:\msys64\ucrt64\bin\ranlib.exe libTetrisCore.a
