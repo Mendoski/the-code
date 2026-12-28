@@ -2,5 +2,8 @@
 board_width = 10
 board_height = 20
 starting_level = 1
-points_per_line = 100
-lines_per_level = 5
+score_single = 100
+score_double = 300
+score_triple = 500
+score_tetris = 800
+lines_per_level = 10
